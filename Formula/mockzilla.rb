@@ -1,26 +1,26 @@
 class Mockzilla < Formula
   desc "Generate APIs with meaningful responses, configurable latency, error codes and more"
   homepage "https://mockzilla.github.io/mockzilla/"
-  version "2.15.0"
+  version "2.15.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mockzilla/mockzilla/releases/download/v#{version}/mockzilla-v#{version}-darwin-arm64"
-      sha256 "10545ab80708cb5d4175a7f16a8b81ad4f16d4965a6b5c5b660a6e3f8c68869f"
+      sha256 "4ad457ac8943e79fc67abfd8d2ce1ce2c0d4c2c3858bcf881d0d3ae755709a93"
     else
       url "https://github.com/mockzilla/mockzilla/releases/download/v#{version}/mockzilla-v#{version}-darwin-amd64"
-      sha256 "32917bfe5d3b64815501f37c4672cfc6b03b35d20c1c06c865c096806638c759"
+      sha256 "ff4ebcebbe75aadc84f5bff584a4ffefa00ff6964523e06def9a19d0fac26bb1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/mockzilla/mockzilla/releases/download/v#{version}/mockzilla-v#{version}-linux-arm64"
-      sha256 "574aacf400f37fc9085bc23983e149cdc05c5997f7ffcf327857d6ef870589ec"
+      sha256 "e992bef4548fdbe4b237202e8bc81fb0e07795414ce1942bc1789c402fe475a0"
     else
       url "https://github.com/mockzilla/mockzilla/releases/download/v#{version}/mockzilla-v#{version}-linux-amd64"
-      sha256 "01cd425334d77e87111949e38826a86d1afc46de1a82986ebe51c6658462ebc3"
+      sha256 "a7645edd4c39dc8d5da10f76ba2e40a22978e5f192130023377e4a906c959f6a"
     end
   end
 
